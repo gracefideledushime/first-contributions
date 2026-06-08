@@ -293,6 +293,7 @@
 - [Gladwin Ly](https://github.com/gladwin-ly)
 - [Gnaneshwwaran K](https://github.com/rocklegend14)
 - [Gourav soni](https://github.com/mrgaurav81)
+- [Grace Fidele Dushime](https://github.com/gracefideledushime)
 - [Grey Cole](https://github.com/cipnrkorvo1)
 - [Gui Jingzhao](https://github.com/PersianCat-tech)
 - [Guilherme Gomes](https://github.com/guilhermeGH900)
